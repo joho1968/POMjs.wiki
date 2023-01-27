@@ -1,5 +1,3 @@
-# POMjs wiki
-
 I don't expect this "Wiki" to become a thing, but a few things may need to go here.
 
 ## Roadmap
